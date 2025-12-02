@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">GameStoreKeren</string>
+
+    <!-- Genres -->
+    <string-array name="genres_array">
+        <item>Action</item>
+        <item>Adventure</item>
+        <item>Puzzle</item>
+        <item>Horror</item>
+        <item>Casual</item>
+        <item>Fighting</item>
+        <item>Strategy</item>
+        <item>RPG</item>
+        <item>Sports</item>
+        <item>Simulation</item>
+        <item>All</item>
+    </string-array>
+</resources>
